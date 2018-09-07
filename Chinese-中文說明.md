@@ -31,7 +31,7 @@ $ go clean -i github.com/stinkingbanana/tut
 
 # 可使用的背景伺服器端點
 背景伺服器會開在 ```http://localhost:5487```.
-<p align="center"><img src="doc/getunfollowers.jpg" alt="TUT endpoints demo"></p>
+<p align="center"><img src="https://github.com/StinkingBanana/tut/blob/master/doc/getunfollowers.jpg" alt="TUT endpoints demo"></p>
 
 ## 查看所有追隨者
 ```
