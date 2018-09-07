@@ -1,7 +1,7 @@
 # TUT, Twitch 退追頻道追蹤器
 <p align="center"><img src="https://github.com/StinkingBanana/tut/blob/master/doc/tut.gif" alt="TUT demo"></p>
 
-_注意: 上方的GIF動圖只是展示用不代表成品，裡面特別改成每分鐘更新一次，而且有做快轉處理。正常的預設更新週期為一小時。_
+_注意: 上方的GIF動圖只是展示用不代表成品，裡面特別改成每分鐘更新一次，而且有做快轉處理。正常的預設更新週期為60分鐘。_
 
 # 安裝說明
 
