@@ -23,8 +23,18 @@ $ go clean -i github.com/stinkingbanana/tut
 1. 雙擊```tut.exe``` 或是 使用指令```tut``` 啟動程式
 2. 如果你有自己的ClientID請輸入或直接Enter使用內建的ClientID或已儲存的  
 你可以免費從[https://dev.twitch.tv/dashboard](https://dev.twitch.tv/dashboard)申請你自己的ClientID。
-3. 如果你有自己的OAuth密碼請輸入或直接Enter使用已儲存的或是不使用    
-你可以免費從[https://twitchapps.com/tmi/](https://twitchapps.com/tmi/)獲取你的OAuth密碼。登入網址之後，複製貼上整串```oauth:[tokens]```
+3. 輸入AccessToken或是使用已儲存的 (Your input will be remembered.)
+
+   - 取得AccessTokem使用以下的連結
+
+   ```
+     https://id.twitch.tv/oauth2/authorize?response_type=token&client_id={ClientID}&redirect_uri=http://localhost&scope=viewing_activity_read
+   ```
+   - 把以上連結中的{ClientID} 改成你自己的 ClientID 然後輸入到瀏覽器。
+   - 按下同意認證。
+   - 如果沒有問題，你的頁面會變成空白的頁面，網址列會顯示類似 http://localhost/#access_token={AccessToken}&...
+   - 從網址裡把 {AccessToken} 的部分擷取，那就是我們要的AccessToken。
+   - 注意: AccessToken 有時效性。如果過期了，請回來使用同一種方法生成新的AccessToekn。
 4. 輸入你要追蹤的Twitch帳號。帳號通常是直播網址最後面的英文 https://twitch.tv/[stinkingbanana]
 5. 輸入你的更新週期```X```分鐘或是直接Enter使用預設或已儲存的更新週期。預設週期為60分鐘。
 6. 輸入背景伺服器的Port或是直接Enter使用預設或已儲存的Port。預設背景伺服器的Port為5487。
